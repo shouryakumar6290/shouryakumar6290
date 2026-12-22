@@ -1,164 +1,102 @@
 <div align="center">
 
-<!-- Header Section with Twinkling Gradient -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=00c6ff,0072ff&height=250&section=header&text=Hello,%20I'm%20Shourya%20Kumar!&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=AI%20Developer%20%7C%20Deep%20Learning%20Enthusiast%20%7C%20MERN%20Stack&descAlignY=55&descAlign=62" width="100%"/>
-
-<!-- Animated Welcome Text -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=800&size=25&pause=1000&color=00d2ff&center=true&vCenter=true&width=800&lines=✨+Welcome+To+My+GitHub+Profile+✨;🚀+Transforming+Ideas+Into+Scalable+Code;🧠+Exploring+the+World+of+AI+%26+Deep+Learning" alt="Welcome" />
-
-<br><br>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:0072ff,100:00c6ff&height=280&section=header&text=Shourya%20Kumar&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=AI%20Developer%20%E2%80%A2%20Deep%20Learning%20%E2%80%A2%20MERN%20Stack&descAlignY=65&descSize=20" width="100%" alt="Shourya Kumar" />
 
 <a href="https://github.com/shouryakumar6290">
-  <img src="https://komarev.com/ghpvc/?username=shouryakumar6290&label=Profile%20Views&color=00d2ff&style=for-the-badge&logo=github" alt="Profile Views" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=00D2FF&center=true&vCenter=true&width=700&lines=Hi+there+%F0%9F%91%8B+Welcome+to+my+profile;B.Tech+Computer+Science+Student;Building+with+AI+%26+Deep+Learning;Full+Stack+MERN+Developer;Turning+ideas+into+scalable+code+%F0%9F%9A%80" alt="Typing animation" />
 </a>
 
-<br><br>
+<br/>
 
-<!-- Stylish Aqua Divider -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
-
-</div>
-
-### 💫 About Me
-
-<table align="center" style="border: none; background: transparent;">
-  <tr style="border: none;">
-    <td width="60%" style="border: none;">
-      <div align="left">
-        🎓 <b>Education:</b> B.Tech Computer Science Engineering Student.<br><br>
-        🤖 <b>AI Enthusiast:</b> Passionate about Artificial Intelligence and building scalable AI solutions.<br><br>
-        🧠 <b>Machine Learning:</b> Enthusiast in Deep Learning & ML architectures.<br><br>
-        🌐 <b>Full Stack:</b> Experienced in building applications as a MERN Developer.<br><br>
-        💻 <b>Core Skills:</b> Strong foundational knowledge in Data Structures & Algorithms.<br><br>
-        ☁️ <b>Exploring:</b> Constantly expanding my skills in Cloud Computing & DevOps.<br>
-      </div>
-    </td>
-    <td width="40%" align="center" style="border: none;">
-      <!-- UPDATED VISUAL: Replaced broken blue strip with relevant AI animation -->
-      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdWpmeDZndXA0NDI1Y3RtZzNidm4ycHd5cWZ5b2hhczU0MzNqdGhwcyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/qgQUggAC3Pfv687qPC/giphy.gif" alt="AI Server Animation" width="280" />
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
-</div>
-
-### 🤝 Connect With Me
-
-<div align="center">
-  <a href="mailto:shouryakumar6290@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/shourya-kumar-83b47741a"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/shouryakumar6290"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://leetcode.com/u/shourya_Kumar/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="https://www.instagram.com/theshouryakumar"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://www.facebook.com/shourya.kumar.37266136"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
-</div>
-
-### 💻 Tech Stack
-
-<div align="center">
-
-<p align="center"><b>Programming Languages</b></p>
-<table align="center">
-  <tr>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="45" height="45" alt="Python" /><br><b>Python</b></td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript" /><br><b>JavaScript</b></td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="45" height="45" alt="TypeScript" /><br><b>TypeScript</b></td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="45" height="45" alt="C++" /><br><b>C++</b></td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="45" height="45" alt="Java" /><br><b>Java</b></td>
-  </tr>
-</table>
-
-<p align="center"><b>AI & Machine Learning</b></p>
-<table align="center">
-  <tr>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="45" height="45" alt="TensorFlow" /><br><b>TensorFlow</b></td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="45" height="45" alt="PyTorch" /><br><b>PyTorch</b></td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="45" height="45" alt="Scikit-Learn" /><br><b>Scikit-Learn</b></td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="45" height="45" alt="Pandas" /><br><b>Pandas</b></td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="45" height="45" alt="NumPy" /><br><b>NumPy</b></td>
-  </tr>
-</table>
-
-<p align="center"><b>Frontend Development</b></p>
-<table align="center">
-  <tr>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="45" height="45" alt="React" /><br><b>React</b></td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5" /><br><b>HTML5</b></td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="45" height="45" alt="CSS3" /><br><b>CSS3</b></td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="45" height="45" alt="Tailwind" /><br><b>Tailwind</b></td>
-  </tr>
-</table>
-
-<p align="center"><b>Backend & Databases</b></p>
-<table align="center">
-  <tr>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="45" height="45" alt="Node.js" /><br><b>Node.js</b></td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" width="45" height="45" alt="Express" /><br><b>Express</b></td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="45" height="45" alt="MongoDB" /><br><b>MongoDB</b></td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL" /><br><b>MySQL</b></td>
-  </tr>
-</table>
-
-<p align="center"><b>Tools & Cloud</b></p>
-<table align="center">
-  <tr>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="45" height="45" alt="Git" /><br><b>Git</b></td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="45" height="45" alt="Docker" /><br><b>Docker</b></td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="45" height="45" alt="AWS" /><br><b>AWS</b></td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="45" height="45" alt="Linux" /><br><b>Linux</b></td>
-  </tr>
-</table>
+<img src="https://komarev.com/ghpvc/?username=shouryakumar6290&label=Profile%20Views&color=0072ff&style=for-the-badge" alt="Profile views" />
+<a href="https://github.com/shouryakumar6290?tab=followers">
+  <img src="https://img.shields.io/github/followers/shouryakumar6290?style=for-the-badge&logo=github&color=00c6ff&labelColor=0d1117" alt="Followers" />
+</a>
 
 </div>
 
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" alt="" />
+
+## 🚀 About Me
+
+<img align="right" width="320" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdWpmeDZndXA0NDI1Y3RtZzNidm4ycHd5cWZ5b2hhczU0MzNqdGhwcyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/qgQUggAC3Pfv687qPC/giphy.gif" alt="AI animation" />
+
+```python
+class ShouryaKumar:
+    role      = "AI Developer"
+    education = "B.Tech, Computer Science"
+    stack     = ["MERN", "Python", "Deep Learning"]
+    strength  = "Data Structures & Algorithms"
+    exploring = ["Agentic AI", "Cloud", "DevOps"]
+
+    def motto(self):
+        return "Keep Learning. Keep Building."
+```
+
+- 🤖 Passionate about building **scalable AI solutions**
+- 🧠 Diving deep into **ML and Deep Learning architectures**
+- 🌐 Building full stack apps with the **MERN stack**
+- ☁️ Currently exploring **Cloud Computing and DevOps**
+
+<br clear="both"/>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" alt="" />
+
+## 🛠️ Tech Arsenal
+
 <div align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
+
+| 🔤 Languages | <img src="https://skillicons.dev/icons?i=py,js,ts,cpp,java&theme=dark" alt="Python, JavaScript, TypeScript, C++, Java" /> |
+|:---:|:---|
+| 🧠 **AI / ML** | <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark" alt="TensorFlow, PyTorch, Scikit-learn" /><br/><img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" /> |
+| 🎨 **Frontend** | <img src="https://skillicons.dev/icons?i=react,html,css,tailwind&theme=dark" alt="React, HTML, CSS, Tailwind" /> |
+| ⚙️ **Backend & DB** | <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" alt="Node.js, Express, MongoDB, MySQL" /> |
+| ☁️ **Tools & Cloud** | <img src="https://skillicons.dev/icons?i=git,docker,aws,linux&theme=dark" alt="Git, Docker, AWS, Linux" /> |
+
 </div>
 
-### 📊 GitHub Analytics
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" alt="" />
+
+## 📊 GitHub Analytics
 
 <div align="center">
-  <!-- Top Languages Card (Using optimized mirror server) -->
-  <img height="180em" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=shouryakumar6290&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" />
-  
-  <!-- Global Profile Stats Card (Using optimized mirror server) -->
-  <img height="180em" src="https://github-readme-stats-one-bice.vercel.app/api?username=shouryakumar6290&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+
+<img height="180" src="https://github-readme-stats-one-bice.vercel.app/api?username=shouryakumar6290&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=shouryakumar6290&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=shouryakumar6290&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shouryakumar6290&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph" />
+
 </div>
 
-<br>
-
-<h4 align="center">📈 Activity Graph</h4>
+## 🐍 Contribution Snake
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shouryakumar6290&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shouryakumar6290/shouryakumar6290/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/shouryakumar6290/shouryakumar6290/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake" />
+  </picture>
 </div>
 
-<br>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" alt="" />
 
-<h4 align="center">🐍 Contribution Snake Game</h4>
-
-<div align="center">
-  <!-- Dynamic Contribution Snake -->
-  <img alt="github contribution grid snake animation" src="https://github.com/shouryakumar6290/shouryakumar6290/blob/output/github-contribution-grid-snake-dark.svg">
-</div>
+## 🤝 Let's Connect
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
-</div>
 
-<br>
+<a href="mailto:shouryakumar6290@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://www.linkedin.com/in/shourya-kumar-83b47741a"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/shourya_Kumar/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="https://www.instagram.com/theshouryakumar"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.facebook.com/shourya.kumar.37266136"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=20&pause=1000&color=00d2ff&center=true&vCenter=true&width=600&lines=Keep+Learning+•+Keep+Building+•+Keep+Growing" alt="Quote" />
-</p>
+<br/><br/>
 
-<!-- Footer Section -->
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=00c6ff,0072ff&height=120&section=footer" width="100%"/>
+⭐ **If you like my work, drop a star on my repositories!** ⭐
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=130&section=footer" width="100%" alt="" />
+
 </div>
