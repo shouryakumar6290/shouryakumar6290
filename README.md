@@ -1,6 +1,25 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:ff4d8d,50:7b2ff7,100:00d2ff&height=300&section=header&text=SHOURYA%20KUMAR&fontSize=70&fontColor=ffffff&stroke=00d2ff&strokeWidth=2&animation=twinkling&desc=AI%20Developer%20%E2%80%A2%20Deep%20Learning%20%E2%80%A2%20MERN%20Stack&descAlignY=72&descSize=20" width="100%" alt="Shourya Kumar" />
+<img src="./header.svg" width="100%" alt="Shourya Kumar - AI Developer, Deep Learning, MERN" />
+
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
+
+<h2 align="center"><img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rocket/3D/rocket_3d.png" width="45" alt="Rocket" title="Rocket" /> Let's Connect <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rocket/3D/rocket_3d.png" width="45" alt="Rocket" title="Rocket" /></h2>
+
+<div align="center">
+
+<a href="mailto:shouryakumar6290@gmail.com" title="Gmail"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://www.linkedin.com/in/shourya-kumar-83b47741a" title="LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/shourya_Kumar/" title="LeetCode"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+<a href="https://www.instagram.com/theshouryakumar" title="Instagram"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.facebook.com/shourya.kumar.37266136" title="Facebook"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+
+</div>
+
+<div align="center">
+
 
 <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Robot/3D/robot_3d.png" width="70" alt="Robot" title="Robot" /> &nbsp; <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Brain/3D/brain_3d.png" width="70" alt="Brain" title="Brain" /> &nbsp; <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rocket/3D/rocket_3d.png" width="70" alt="Rocket" title="Rocket" /> &nbsp; <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Laptop/3D/laptop_3d.png" width="70" alt="Laptop" title="Laptop" /> &nbsp; <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Gem%20stone/3D/gem_stone_3d.png" width="70" alt="Gem stone" title="Gem stone" />
 
@@ -71,17 +90,6 @@
   <img alt="github contribution grid snake animation" src="https://github.com/shouryakumar6290/shouryakumar6290/blob/output/github-contribution-grid-snake-dark.svg">
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
-
-<h2 align="center"><img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rocket/3D/rocket_3d.png" width="45" alt="Rocket" title="Rocket" /> Let's Connect <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rocket/3D/rocket_3d.png" width="45" alt="Rocket" title="Rocket" /></h2>
-
 <div align="center">
-
-<a href="mailto:shouryakumar6290@gmail.com" title="Gmail"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-<a href="https://www.linkedin.com/in/shourya-kumar-83b47741a" title="LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://leetcode.com/u/shourya_Kumar/" title="LeetCode"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
-<a href="https://www.instagram.com/theshouryakumar" title="Instagram"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://www.facebook.com/shourya.kumar.37266136" title="Facebook"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d2ff,50:7b2ff7,100:ff4d8d&height=150&section=footer&text=Keep%20Learning%20%E2%80%A2%20Keep%20Building&fontSize=24&fontColor=ffffff&fontAlignY=70&animation=twinkling" width="100%" alt="Footer" />
 </div>
