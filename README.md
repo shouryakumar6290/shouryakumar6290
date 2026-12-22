@@ -23,7 +23,7 @@
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=2500&pause=2000&color=00D2FF&center=true&vCenter=true&width=700&lines=About+Me" alt="About Me" /></p>
 
-<p align="center">🎓 B.Tech CSE at <b>KIIT</b> &nbsp;•&nbsp; 📈 CGPA <b>9.74</b> (till 4th sem)<br/>
+<p align="center">🎓 B.Tech CSE at <b>KIIT</b> &nbsp;•&nbsp; 📈 CGPA <b>9.7</b> (till 4th sem)<br/>
 I build deep learning models and full stack AI applications.<br/><br/>
 <img src="https://img.shields.io/badge/Open_to-Internships-00C853?style=for-the-badge" alt="Open to internships" /></p>
 
