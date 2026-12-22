@@ -93,9 +93,10 @@ I build deep learning models and full stack AI applications.<br/><br/>
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=2500&pause=2000&color=00D2FF&center=true&vCenter=true&width=700&lines=Leadership+%26+Activities" alt="Leadership & Activities" /></p>
 
-- 🎓 **KIIT Alumni Society**, University Level Coordinator
+- 🎓 **KIIT Alumni Cell**, University Level Coordinator
 - 🛡️ **Cyber Peace Corps**, AI/ML Researcher
-- 💡 **Enactus**, R&D Member &nbsp;•&nbsp; ✍️ **Konnexions**, Technical Content Creator
+- 💡 **Enactus**, R&D Member 
+- ✍️ **Konnexions**, Technical Content Creator
 - 🩺 **Kimaya**, Healthcare Technologist (R&D)
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
