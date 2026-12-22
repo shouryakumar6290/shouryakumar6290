@@ -1,125 +1,204 @@
-<div align="center">
+<!-- ═══════════════ HEADER ═══════════════ -->
 
-<img src="./header.svg" width="100%" alt="Shourya Kumar" />
+<p align="center">
+  <img src="./header.svg" width="100%" alt="Shourya Kumar · AI Developer · Deep Learning · MERN" />
+</p>
 
-</div>
+<!-- ═══════════════ LET'S CONNECT ═══════════════ -->
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
+<h2 align="center">🤝 Let’s Connect</h2>
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=2500&pause=2000&color=00D2FF&center=true&vCenter=true&width=700&lines=Let%27s+Connect" alt="Let’s Connect" /></p>
+<p align="center">
 
-<div align="center">
+  <a href="mailto:shouryakumar6290@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-201532?style=for-the-badge&logo=gmail&logoColor=FF6B86" alt="Gmail" />
+  </a>
 
-<a href="mailto:shouryakumar6290@gmail.com" title="Gmail"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-<a href="https://www.linkedin.com/in/shourya-kumar-83b47741a" title="LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://leetcode.com/u/shourya_Kumar/" title="LeetCode"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
-<a href="https://www.instagram.com/theshouryakumar" title="Instagram"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://www.facebook.com/shourya.kumar.37266136" title="Facebook"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://www.linkedin.com/in/shourya-kumar-83b47741a">
+    <img src="https://img.shields.io/badge/in-LinkedIn-162244?style=for-the-badge&labelColor=1769C2" alt="LinkedIn" />
+  </a>
 
+  <a href="https://leetcode.com/u/shourya_Kumar/">
+    <img src="https://img.shields.io/badge/LeetCode-201532?style=for-the-badge&logo=leetcode&logoColor=FFB75E" alt="LeetCode" />
+  </a>
 
-</div>
+  <a href="https://www.instagram.com/theshouryakumar">
+    <img src="https://img.shields.io/badge/Instagram-201532?style=for-the-badge&logo=instagram&logoColor=FF57AD" alt="Instagram" />
+  </a>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
+  <a href="https://www.facebook.com/shourya.kumar.37266136">
+    <img src="https://img.shields.io/badge/Facebook-162244?style=for-the-badge&logo=facebook&logoColor=61CFFF" alt="Facebook" />
+  </a>
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=2500&pause=2000&color=00D2FF&center=true&vCenter=true&width=700&lines=About+Me" alt="About Me" /></p>
+</p>
 
-<p align="center">🎓 B.Tech CSE at <b>KIIT</b> &nbsp;•&nbsp; 📈 CGPA <b>9.7 <br/>
-I build deep learning models and full stack AI applications.<br/><br/>
-<img src="https://img.shields.io/badge/Open_to-Internships-00C853?style=for-the-badge" alt="Open to internships" /></p>
+<!-- ═══════════════ ABOUT ME ═══════════════ -->
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
+<h2 align="center">👋 About Me</h2>
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=2500&pause=2000&color=00D2FF&center=true&vCenter=true&width=700&lines=Internships" alt="Internships" /></p>
+<p align="center">
+  I’m <b>Shourya</b>, a B.Tech Computer Science student at <b>KIIT</b> with a <b>9.7 CGPA</b>.<br/>
+  I build deep learning models and full-stack apps. My projects use speech to detect stress,<br/>
+  photos to help students sort waste in Japan, and meal logs to estimate nutrient intake.
+</p>
+
+<!-- LIVE VISITOR COUNTER -->
+
+<p align="center">
+  <a href="mailto:shouryakumar6290@gmail.com?subject=Internship%20opportunity">
+    <img src="https://img.shields.io/badge/Open_to-Internships-067A72?style=for-the-badge&labelColor=14132B" alt="Open to internships" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=shouryakumar6290&label=Profile%20Views&color=7945D9&style=for-the-badge" alt="Profile Views" />
+</p>
+
+<!-- ═══════════════ INTERNSHIPS ═══════════════ -->
+
+<h2 align="center">💼 Internships</h2>
+
+| Organization & role | My work |
+| :--- | :--- |
+| **BIT Mesra**<br>Deep Learning Intern | Trained a speech stress classifier with PyTorch and Wav2Vec2. It achieved **78.57% accuracy** and an **80.65% F1 score**. |
+| **AICTE – Cisco**<br>AI/ML Virtual Intern | Analyzed datasets using statistical methods and built machine learning models to make predictions. |
+| **KIIT-Kareer School**<br>AI/ML Intern | Built **Career Navigator**, a career recommendation tool with an AI chatbot, using React, TypeScript, Vite and Tailwind CSS. |
+
+<!-- ═══════════════ FEATURED PROJECTS ═══════════════ -->
+
+<h2 align="center">🚀 Featured Projects</h2>
 
 <table align="center">
-<tr><th>Organisation &amp; Role</th><th>What I did</th></tr>
-<tr><td><b>🔬 BIT Mesra</b><br/>Deep Learning Intern</td><td>Built a transformer-based speech stress model with <b>PyTorch</b> and <b>Wav2Vec2</b>: <b>78.57% accuracy</b>, <b>80.65% F1</b></td></tr>
-<tr><td><b>🌐 AICTE – Cisco</b><br/>AI/ML Virtual Intern</td><td>Applied machine learning, statistical analysis and predictive modeling to practical datasets</td></tr>
-<tr><td><b>🧭 KIIT-Kareer School</b><br/>AI/ML Intern</td><td>Built <b>Career Navigator</b> (React, TypeScript, Vite, Tailwind) with a recommendation engine and AI chatbot</td></tr>
+<tr>
+
+<td width="50%" valign="top">
+<h3>🗾 Konnichiwa Japan</h3>
+Students can practice Japanese and photograph an item to check local waste rules.
+<br/><br/>
+<sub>React · Node.js · Express · MongoDB · Clerk · Gemini</sub>
+<br/><br/>
+<a href="https://konnichiwa-japan-full.vercel.app/"><b>Demo</b></a>
+·
+<a href="https://github.com/shouryakumar6290/Konnichiwa_Japan">Code</a>
+</td>
+
+<td width="50%" valign="top">
+<h3>🥗 NutraRecall</h3>
+A guided 24-hour food diary estimates daily nutrient intake and works offline.
+<br/><br/>
+<sub>JavaScript · Node.js · Express · HTML · CSS</sub>
+<br/><br/>
+<a href="https://dietrecall.vercel.app/"><b>Demo</b></a>
+·
+<a href="https://github.com/shouryakumar6290/NutraRecall">Code</a>
+</td>
+
+</tr>
+<tr>
+
+<td width="50%" valign="top">
+<h3>❤️ CardioSense AI</h3>
+A model uses 13 health indicators to estimate heart disease risk across four levels.
+<br/><br/>
+<sub>Python · scikit-learn · pandas · Seaborn</sub>
+<br/><br/>
+<a href="https://github.com/shouryakumar6290/Heart_disease_detector"><b>Source code</b></a>
+</td>
+
+<td width="50%" valign="top">
+<h3>🎙️ MindWave AI</h3>
+A transformer classifies speech recordings as stressed or unstressed.
+<br/><br/>
+<sub>Python · PyTorch · Wav2Vec2 · Transformers</sub>
+<br/><br/>
+<a href="https://stressdetector.vercel.app/"><b>Demo</b></a>
+·
+<a href="https://github.com/shouryakumar6290/Stress_Detection_from_Speech_Using_Transformer_Based_Deep_Learning">Code</a>
+</td>
+
+</tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
+<!-- ═══════════════ TECH STACK ═══════════════ -->
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=2500&pause=2000&color=00D2FF&center=true&vCenter=true&width=700&lines=Featured+Projects" alt="Featured Projects" /></p>
+<h2 align="center">🛠️ Tech Stack</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,java,js,ts,react,nodejs,express,mongodb,mysql,git,docker,aws,figma&perline=8&theme=dark" width="440" alt="Technology Stack" />
+</p>
+
+| Area | Languages & tools |
+| :--- | :--- |
+| **🧠 AI & Data** | PyTorch · TensorFlow · scikit-learn · NumPy · pandas · Matplotlib · Seaborn · Jupyter · Anaconda · Gemini · Groq |
+| **💻 Languages** | Python · Java · JavaScript · TypeScript · C · C++ · SQL · Bash · Markdown · Verilog |
+| **🎨 Frontend** | React · Redux · Vite · Tailwind CSS · HTML · CSS · Axios · React Router · React Hook Form · Motion |
+| **⚙️ Backend** | Node.js · Express · npm · JWT · Nodemon · Clerk · ImageKit |
+| **🗄️ Databases** | MongoDB · MySQL · SQLite · Supabase · Firebase · Mongoose |
+| **☁️ Cloud & Hosting** | AWS · Vercel · Netlify · Linux · Render |
+| **🔧 Developer Tools** | Git · GitHub · Docker · Postman · VS Code |
+| **🎬 Design & Video** | Figma · After Effects · Canva |
+
+<!-- ═══════════════ LEADERSHIP ═══════════════ -->
+
+<h2 align="center">🌟 Leadership &amp; Activities</h2>
 
 <table align="center">
+
 <tr>
-<td width="33%" valign="top"><h3 align="center">🗾 Konnichiwa Japan</h3>Relocation and Japanese learning platform with a Gemini-powered garbage sorting assistant.<br/><br/><sub>React · Node · Express · MongoDB · Clerk · Gemini</sub></td>
-<td width="33%" valign="top"><h3 align="center">🥗 NutraRecall</h3>24-hour diet recall web app with guided interviews, nutrition calculations and offline support.<br/><br/><sub>JavaScript · Node · Express · HTML · CSS</sub></td>
-<td width="33%" valign="top"><h3 align="center">❤️ CardioSense AI</h3>Heart disease risk model using 13 health parameters, with 4 risk levels.<br/><br/><sub>Python · scikit-learn · pandas · Seaborn</sub></td>
+<td>🎓 <b>KIIT Alumni Cell</b></td>
+<td>University Level Coordinator</td>
 </tr>
+
+<tr>
+<td>🛡️ <b>Cyber Peace Corps</b></td>
+<td>AI/ML Researcher</td>
+</tr>
+
+<tr>
+<td>💡 <b>Enactus</b></td>
+<td>R&amp;D Member</td>
+</tr>
+
+<tr>
+<td>✍️ <b>Konnexions</b></td>
+<td>Technical Content Creator</td>
+</tr>
+
+<tr>
+<td>🩺 <b>Kimaya</b></td>
+<td>Healthcare Technologist (R&amp;D)</td>
+</tr>
+
 </table>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
+<!-- ═══════════════ GITHUB ANALYTICS ═══════════════ -->
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=2500&pause=2000&color=00D2FF&center=true&vCenter=true&width=700&lines=Tech+Stack" alt="Tech Stack" /></p>
+<h2 align="center">📊 GitHub Analytics</h2>
 
-<table align="center">
-<tr>
-<td><b>💻 Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=java&theme=dark" width="44" height="44" alt="Java" title="Java" /> &nbsp; <img src="https://skillicons.dev/icons?i=py&theme=dark" width="44" height="44" alt="Python" title="Python" /> &nbsp; <img src="https://skillicons.dev/icons?i=js&theme=dark" width="44" height="44" alt="JavaScript" title="JavaScript" /> &nbsp; <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="44" height="44" alt="TypeScript" title="TypeScript" /> &nbsp; <img src="https://skillicons.dev/icons?i=c&theme=dark" width="44" height="44" alt="C" title="C" /> &nbsp; <img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="44" height="44" alt="C++" title="C++" /> &nbsp; <img src="https://skillicons.dev/icons?i=bash&theme=dark" width="44" height="44" alt="Bash" title="Bash" /> &nbsp; <img src="https://skillicons.dev/icons?i=md&theme=dark" width="44" height="44" alt="Markdown" title="Markdown" /> &nbsp; <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/azuresqldatabase/azuresqldatabase-original.svg" width="44" height="44" alt="SQL" title="SQL" /><br/><sub>Java · Python · JavaScript · TypeScript · C · C++ · Bash · Markdown · SQL · Verilog</sub></td>
-</tr>
-<tr>
-<td><b>🎨 Frontend</b></td>
-<td><img src="https://skillicons.dev/icons?i=react&theme=dark" width="44" height="44" alt="React" title="React" /> &nbsp; <img src="https://skillicons.dev/icons?i=redux&theme=dark" width="44" height="44" alt="Redux" title="Redux" /> &nbsp; <img src="https://skillicons.dev/icons?i=vite&theme=dark" width="44" height="44" alt="Vite" title="Vite" /> &nbsp; <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="44" height="44" alt="Tailwind" title="Tailwind" /> &nbsp; <img src="https://skillicons.dev/icons?i=html&theme=dark" width="44" height="44" alt="HTML" title="HTML" /> &nbsp; <img src="https://skillicons.dev/icons?i=css&theme=dark" width="44" height="44" alt="CSS" title="CSS" /> &nbsp; <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/axios/axios-plain.svg" width="44" height="44" alt="Axios" title="Axios" /> &nbsp; <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/reactrouter/reactrouter-original.svg" width="44" height="44" alt="React Router" title="React Router" /> &nbsp; <img src="https://cdn.simpleicons.org/reacthookform/EC5990" width="44" height="44" alt="React Hook Form" title="React Hook Form" /> &nbsp; <img src="https://cdn.simpleicons.org/framer/0055FF" width="44" height="44" alt="Motion" title="Motion" /><br/><sub>React · Redux · Vite · Tailwind · HTML · CSS · Axios · React Router · React Hook Form · Motion</sub></td>
-</tr>
-<tr>
-<td><b>⚙️ Backend</b></td>
-<td><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="44" height="44" alt="Node.js" title="Node.js" /> &nbsp; <img src="https://skillicons.dev/icons?i=express&theme=dark" width="44" height="44" alt="Express" title="Express" /> &nbsp; <img src="https://skillicons.dev/icons?i=npm&theme=dark" width="44" height="44" alt="npm" title="npm" /> &nbsp; <img src="https://cdn.simpleicons.org/jsonwebtokens/D63AFF" width="44" height="44" alt="JWT" title="JWT" /> &nbsp; <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/nodemon/nodemon-original.svg" width="44" height="44" alt="Nodemon" title="Nodemon" /> &nbsp; <img src="https://cdn.simpleicons.org/clerk/6C47FF" width="44" height="44" alt="Clerk" title="Clerk" /><br/><sub>Node.js · Express · npm · JWT · Nodemon · Clerk · ImageKit</sub></td>
-</tr>
-<tr>
-<td><b>🗄️ Databases</b></td>
-<td><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="44" height="44" alt="MongoDB" title="MongoDB" /> &nbsp; <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="44" height="44" alt="MySQL" title="MySQL" /> &nbsp; <img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="44" height="44" alt="SQLite" title="SQLite" /> &nbsp; <img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="44" height="44" alt="Supabase" title="Supabase" /> &nbsp; <img src="https://skillicons.dev/icons?i=firebase&theme=dark" width="44" height="44" alt="Firebase" title="Firebase" /> &nbsp; <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/mongoose/mongoose-original.svg" width="44" height="44" alt="Mongoose" title="Mongoose" /><br/><sub>MongoDB · MySQL · SQLite · Supabase · Firebase · Mongoose</sub></td>
-</tr>
-<tr>
-<td><b>☁️ Cloud & Hosting</b></td>
-<td><img src="https://skillicons.dev/icons?i=aws&theme=dark" width="44" height="44" alt="AWS" title="AWS" /> &nbsp; <img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="44" height="44" alt="Vercel" title="Vercel" /> &nbsp; <img src="https://skillicons.dev/icons?i=netlify&theme=dark" width="44" height="44" alt="Netlify" title="Netlify" /> &nbsp; <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="44" height="44" alt="Linux" title="Linux" /> &nbsp; <img src="https://cdn.simpleicons.org/render/46E3B7" width="44" height="44" alt="Render" title="Render" /><br/><sub>AWS · Vercel · Netlify · Linux · Render</sub></td>
-</tr>
-<tr>
-<td><b>🧠 AI & Data</b></td>
-<td><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" width="44" height="44" alt="PyTorch" title="PyTorch" /> &nbsp; <img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" width="44" height="44" alt="TensorFlow" title="TensorFlow" /> &nbsp; <img src="https://skillicons.dev/icons?i=sklearn&theme=dark" width="44" height="44" alt="scikit-learn" title="scikit-learn" /> &nbsp; <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/numpy/numpy-original.svg" width="44" height="44" alt="NumPy" title="NumPy" /> &nbsp; <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/pandas/pandas-original.svg" width="44" height="44" alt="pandas" title="pandas" /> &nbsp; <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/matplotlib/matplotlib-original.svg" width="44" height="44" alt="Matplotlib" title="Matplotlib" /> &nbsp; <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/jupyter/jupyter-original.svg" width="44" height="44" alt="Jupyter" title="Jupyter" /> &nbsp; <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/anaconda/anaconda-original.svg" width="44" height="44" alt="Anaconda" title="Anaconda" /> &nbsp; <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="44" height="44" alt="Gemini" title="Gemini" /><br/><sub>PyTorch · TensorFlow · scikit-learn · NumPy · pandas · Matplotlib · Seaborn · Jupyter · Anaconda · Gemini · Groq</sub></td>
-</tr>
-<tr>
-<td><b>🛠️ Developer Tools</b></td>
-<td><img src="https://skillicons.dev/icons?i=git&theme=dark" width="44" height="44" alt="Git" title="Git" /> &nbsp; <img src="https://skillicons.dev/icons?i=github&theme=dark" width="44" height="44" alt="GitHub" title="GitHub" /> &nbsp; <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="44" height="44" alt="Docker" title="Docker" /> &nbsp; <img src="https://skillicons.dev/icons?i=postman&theme=dark" width="44" height="44" alt="Postman" title="Postman" /> &nbsp; <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="44" height="44" alt="VS Code" title="VS Code" /><br/><sub>Git · GitHub · Docker · Postman · VS Code</sub></td>
-</tr>
-<tr>
-<td><b>🎬 Design & Video</b></td>
-<td><img src="https://skillicons.dev/icons?i=figma&theme=dark" width="44" height="44" alt="Figma" title="Figma" /> &nbsp; <img src="https://skillicons.dev/icons?i=ae&theme=dark" width="44" height="44" alt="After Effects" title="After Effects" /> &nbsp; <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/canva/canva-original.svg" width="44" height="44" alt="Canva" title="Canva" /><br/><sub>Figma · After Effects · Canva</sub></td>
-</tr>
-</table>
+<p align="center">
+  <img width="53%" src="https://github-readme-stats-one-bice.vercel.app/api?username=shouryakumar6290&show_icons=true&theme=radical&hide_border=true&disable_animations=true" alt="GitHub Statistics" />
+  <img width="44%" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=shouryakumar6290&layout=compact&theme=radical&hide_border=true&langs_count=6&disable_animations=true" alt="Most Used Languages" />
+</p>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
+<!-- GitHub Streak -->
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=2500&pause=2000&color=00D2FF&center=true&vCenter=true&width=700&lines=Leadership+%26+Activities" alt="Leadership & Activities" /></p>
+<p align="center">
+  <img width="650" src="https://streak-stats.demolab.com/?user=shouryakumar6290&theme=radical&hide_border=true&disable_animations=true" alt="GitHub Streak" />
+</p>
 
-- 🎓 **KIIT Alumni Cell**, University Level Coordinator
-- 🛡️ **Cyber Peace Corps**, AI/ML Researcher
-- 💡 **Enactus**, R&D Member 
-- ✍️ **Konnexions**, Technical Content Creator
-- 🩺 **Kimaya**, Healthcare Technologist (R&D)
+<!-- Contribution Activity Graph -->
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shouryakumar6290&theme=radical" alt="GitHub Contribution Activity" />
+</p>
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=2500&pause=2000&color=00D2FF&center=true&vCenter=true&width=700&lines=GitHub+Analytics" alt="GitHub Analytics" /></p>
+<!-- ═══════════════ CONTRIBUTION SNAKE ═══════════════ -->
 
-<div align="center">
-<img height="180" src="https://github-readme-stats-one-bice.vercel.app/api?username=shouryakumar6290&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Stats" />
-<img height="180" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=shouryakumar6290&layout=compact&theme=radical&hide_border=true&langs_count=6" alt="Top languages" />
-<br/>
-<img src="https://streak-stats.demolab.com/?user=shouryakumar6290&theme=radical&hide_border=true" alt="Streak" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shouryakumar6290&theme=redical&hide_border=true&area=true" width="100%" alt="Activity graph" />
-</div>
+<h2 align="center">🐍 Contribution Snake</h2>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/shouryakumar6290/shouryakumar6290/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
+</p>
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=2500&pause=2000&color=00D2FF&center=true&vCenter=true&width=700&lines=Contribution+Snake" alt="Contribution Snake" /></p>
+<!-- ═══════════════ ANIMATED FOOTER ═══════════════ -->
 
-<div align="center">
-  <!-- Dynamic Contribution Snake -->
-  <img alt="github contribution grid snake animation" src="https://github.com/shouryakumar6290/shouryakumar6290/blob/output/github-contribution-grid-snake-dark.svg">
-</div>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d2ff,50:7b2ff7,100:ff4d8d&height=150&section=footer&text=Keep%20Learning%20%E2%80%A2%20Keep%20Building&fontSize=24&fontColor=ffffff&fontAlignY=70&animation=twinkling" width="100%" alt="Footer" />
-</div>
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:18dcff,50:7156ff,100:ff329e&height=115&section=footer&text=Keep%20Learning%20%E2%80%A2%20Keep%20Building&fontSize=22&fontColor=ffffff&fontAlignY=76" alt="Keep Learning • Keep Building" />
+</p>
